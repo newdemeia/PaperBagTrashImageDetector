@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# environments
+.venv/
+venv/
+__pycache__/
+
+# large / generated files
+datasets/
+runs/
+*.pt
+my_tests/*.mp4
