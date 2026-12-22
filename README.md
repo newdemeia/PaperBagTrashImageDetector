@@ -154,4 +154,4 @@ Options: `--conf 0.10` changes the confidence threshold, `--source` accepts a si
 - Dataset: *Paper Bags*, Technological Institute of the Philippines, Roboflow Universe, CC BY 4.0
 - Model and framework: [Ultralytics YOLOv8](https://docs.ultralytics.com/)
 - Dataset tooling: [Roboflow](https://roboflow.com)
-- Training platform: Google Colab
+- Training platform: Google Colab (https://colab.research.google.com/drive/1gJE4zFmJJp1QMszufQZ2A8spscARzPw2?usp=sharing). 
