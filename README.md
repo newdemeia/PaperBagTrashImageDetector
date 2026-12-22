@@ -22,7 +22,7 @@ The single script `paperbag_yolov8.py` handles dataset download, training, evalu
 | License | CC BY 4.0 |
 | Class | 1 (`Paper Bag`) |
 | Original size | 455 images |
-
+|My Version | (https://app.roboflow.com/demeias-workspace/paper-bags-ei4kr/1). 
 ### Our customized version (`paperbag-v2-custom`)
 
 The dataset was forked into our own Roboflow workspace and a new version was created:
